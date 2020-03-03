@@ -1,1 +1,1 @@
-Welcome to the Nearby-Shops-End-User-Android-app wiki!
+Developer guide is available at https://developer.nearbyshops.org
